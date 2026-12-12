@@ -1,0 +1,13 @@
+star  four_thirds  []
+one subdivision  four_thirds  [(2, 6)]
+path on five  interval_only  [(2, 3), (3, 4)]
+path on six  interval_only  [(3, 4)]
+two endpoint bunches  interval_only  [(2, 3)]
+path on seven  five_fourths  [(1, 2, 3, 4), (2, 3, 4, 5), (3, 4, 5, 6), (4, 5, 6, 7)]
+double star  five_fourths  [(3, 1, 2, 5)]
+Path-intersection vs direct shapes, labelled input regression only
+4 base vertices 16 inputs {'four_thirds': 16}
+5 base vertices 125 inputs {'four_thirds': 65, 'interval_only': 60}
+6 base vertices 1296 inputs {'five_fourths': 450, 'four_thirds': 126, 'interval_only': 720}
+7 base vertices 16807 inputs {'five_fourths': 13230, 'four_thirds': 217, 'interval_only': 3360}
+PASS examples and regression. No thresholds computed or assumed by Lean.

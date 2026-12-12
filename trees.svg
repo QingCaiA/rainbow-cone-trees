@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="572" viewBox="0 0 1120 572" role="img" aria-labelledby="title desc">
+<title id="title">Which base trees give five-fourths growth?</title>
+<desc id="desc">Omit the universal vertex. The path on seven vertices and double star have five-fourths order. A star with one subdivided edge has four-thirds order. The two groups of leaves at distance three give the remaining family.</desc>
+<rect width="1120" height="572" fill="#f7f9fc"/>
+<g font-family="Segoe UI, Arial, sans-serif" fill="#122b42">
+<text x="36" y="45" font-size="25" font-weight="700">The tree after removing the universal vertex</text>
+<path d="M36 66 H1084 M560 87 V550 M36 310 H1084" fill="none" stroke="#d2dce6" stroke-width="1.6"/>
+<g transform="translate(36 84)">
+<text font-size="21" font-weight="600" x="0" y="25">Seven-vertex path</text>
+<text font-size="20" font-weight="700" x="478" y="25" text-anchor="end" fill="#007665">Θ(k<tspan dy="-8" font-size="14">5/4</tspan><tspan dy="8">)</tspan></text>
+<path d="M26 107 L97 107" stroke="#007665" stroke-width="7" stroke-linecap="round"/>
+<path d="M97 107 L168 107" stroke="#007665" stroke-width="7" stroke-linecap="round"/>
+<path d="M168 107 L239 107" stroke="#007665" stroke-width="7" stroke-linecap="round"/>
+<path d="M239 107 L310 107" stroke="#506c81" stroke-width="4" stroke-linecap="round"/>
+<path d="M310 107 L381 107" stroke="#506c81" stroke-width="4" stroke-linecap="round"/>
+<path d="M381 107 L452 107" stroke="#506c81" stroke-width="4" stroke-linecap="round"/>
+<circle cx="26" cy="107" r="9" fill="#fcfdff" stroke="#163b55" stroke-width="4"/>
+<circle cx="97" cy="107" r="9" fill="#fcfdff" stroke="#163b55" stroke-width="4"/>
+<circle cx="168" cy="107" r="9" fill="#fcfdff" stroke="#163b55" stroke-width="4"/>
+<circle cx="239" cy="107" r="9" fill="#fcfdff" stroke="#163b55" stroke-width="4"/>
+<circle cx="310" cy="107" r="9" fill="#fcfdff" stroke="#163b55" stroke-width="4"/>
+<circle cx="381" cy="107" r="9" fill="#fcfdff" stroke="#163b55" stroke-width="4"/>
+<circle cx="452" cy="107" r="9" fill="#fcfdff" stroke="#163b55" stroke-width="4"/>
+<text x="0" y="199" font-size="17" fill="#344e62">Two four-vertex paths share just one vertex.</text>
+</g>
+<g transform="translate(594 84)">
+<text font-size="21" font-weight="600" x="0" y="25">Double star</text>
+<text font-size="20" font-weight="700" x="478" y="25" text-anchor="end" fill="#007665">Θ(k<tspan dy="-8" font-size="14">5/4</tspan><tspan dy="8">)</tspan></text>
+<path d="M64 60 L176 106" stroke="#506c81" stroke-width="4" stroke-linecap="round"/>
+<path d="M64 154 L176 106" stroke="#506c81" stroke-width="4" stroke-linecap="round"/>
+<path d="M176 106 L300 106" stroke="#007665" stroke-width="7" stroke-linecap="round"/>
+<path d="M300 106 L412 60" stroke="#506c81" stroke-width="4" stroke-linecap="round"/>
+<path d="M300 106 L412 154" stroke="#506c81" stroke-width="4" stroke-linecap="round"/>
+<circle cx="64" cy="60" r="9" fill="#fcfdff" stroke="#163b55" stroke-width="4"/>
+<circle cx="64" cy="154" r="9" fill="#fcfdff" stroke="#163b55" stroke-width="4"/>
+<circle cx="176" cy="106" r="9" fill="#fcfdff" stroke="#163b55" stroke-width="4"/>
+<circle cx="300" cy="106" r="9" fill="#fcfdff" stroke="#163b55" stroke-width="4"/>
+<circle cx="412" cy="60" r="9" fill="#fcfdff" stroke="#163b55" stroke-width="4"/>
+<circle cx="412" cy="154" r="9" fill="#fcfdff" stroke="#163b55" stroke-width="4"/>
+<text x="0" y="199" font-size="17" fill="#344e62">Both ends of the shared edge have degree three.</text>
+</g>
+<g transform="translate(36 329)">
+<text font-size="21" font-weight="600" x="0" y="25">One subdivided spoke</text>
+<text font-size="20" font-weight="700" x="478" y="25" text-anchor="end" fill="#395ca1">Θ(k<tspan dy="-8" font-size="14">4/3</tspan><tspan dy="8">)</tspan></text>
+<path d="M58 64 L174 111" stroke="#506c81" stroke-width="4" stroke-linecap="round"/>
+<path d="M44 111 L174 111" stroke="#506c81" stroke-width="4" stroke-linecap="round"/>
+<path d="M58 158 L174 111" stroke="#506c81" stroke-width="4" stroke-linecap="round"/>
+<path d="M174 111 L301 111" stroke="#506c81" stroke-width="4" stroke-linecap="round"/>
+<path d="M301 111 L424 111" stroke="#395ca1" stroke-width="7" stroke-linecap="round"/>
+<circle cx="58" cy="64" r="9" fill="#fcfdff" stroke="#163b55" stroke-width="4"/>
+<circle cx="44" cy="111" r="9" fill="#fcfdff" stroke="#163b55" stroke-width="4"/>
+<circle cx="58" cy="158" r="9" fill="#fcfdff" stroke="#163b55" stroke-width="4"/>
+<circle cx="174" cy="111" r="9" fill="#fcfdff" stroke="#163b55" stroke-width="4"/>
+<circle cx="301" cy="111" r="9" fill="#fcfdff" stroke="#163b55" stroke-width="4"/>
+<circle cx="424" cy="111" r="9" fill="#fcfdff" stroke="#163b55" stroke-width="4"/>
+<text x="0" y="199" font-size="17" fill="#344e62">Only one edge extends beyond the central star.</text>
+</g>
+<g transform="translate(594 329)">
+<text font-size="21" font-weight="600" x="0" y="25">Leaves at the two ends</text>
+<text font-size="20" font-weight="700" x="478" y="25" text-anchor="end" fill="#985015">Order unresolved</text>
+<path d="M18 62 L111 109" stroke="#506c81" stroke-width="4" stroke-linecap="round"/>
+<path d="M18 156 L111 109" stroke="#506c81" stroke-width="4" stroke-linecap="round"/>
+<path d="M111 109 L194 109" stroke="#506c81" stroke-width="4" stroke-linecap="round"/>
+<path d="M194 109 L281 109" stroke="#985015" stroke-width="7" stroke-linecap="round"/>
+<path d="M281 109 L365 109" stroke="#506c81" stroke-width="4" stroke-linecap="round"/>
+<path d="M365 109 L458 62" stroke="#506c81" stroke-width="4" stroke-linecap="round"/>
+<path d="M365 109 L458 156" stroke="#506c81" stroke-width="4" stroke-linecap="round"/>
+<circle cx="18" cy="62" r="9" fill="#fcfdff" stroke="#163b55" stroke-width="4"/>
+<circle cx="18" cy="156" r="9" fill="#fcfdff" stroke="#163b55" stroke-width="4"/>
+<circle cx="111" cy="109" r="9" fill="#fcfdff" stroke="#163b55" stroke-width="4"/>
+<circle cx="194" cy="109" r="9" fill="#fcfdff" stroke="#163b55" stroke-width="4"/>
+<circle cx="281" cy="109" r="9" fill="#fcfdff" stroke="#163b55" stroke-width="4"/>
+<circle cx="365" cy="109" r="9" fill="#fcfdff" stroke="#163b55" stroke-width="4"/>
+<circle cx="458" cy="62" r="9" fill="#fcfdff" stroke="#163b55" stroke-width="4"/>
+<circle cx="458" cy="156" r="9" fill="#fcfdff" stroke="#163b55" stroke-width="4"/>
+<text x="0" y="199" font-size="17" fill="#344e62">Every four-vertex path uses the highlighted edge.</text>
+</g>
+</g>
+</svg>
