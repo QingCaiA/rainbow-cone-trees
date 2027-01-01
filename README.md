@@ -1,12 +1,14 @@
-# A fourth scale for rainbow quotas on 2-trees
+# Rainbow quota thresholds for 2-trees with and without a universal vertex
 
 [中文成果说明](README.zh-CN.md) · [Paper in Chinese](PAPER.md) · [Theorem map](CLAIMS.md) · [Prior work](PRIORITY.md) · [Kernel log](verification/check.txt)
 
-**A fixed 2-tree has linear threshold exactly when it has no universal vertex.** Every fixed 2-tree with a universal vertex has a lower bound of order $k^{5/4}$. This is tight on a broad family, giving a growth rate strictly between $k$ and $k^{4/3}$.
+For a fixed 2-tree on at least three vertices, the rainbow quota threshold grows linearly in $k$ exactly when no vertex is adjacent to all others. A universal vertex forces a lower bound of order $k^{5/4}$. The tree left after removing that vertex determines a family for which this lower bound is sharp.
+
+A subsequent study gives a full [classification of fixed 2-trees on at least five vertices](https://github.com/QingCaiA/rainbow-two-tree-orders).
 
 For a fixed graph $H$ and a positive integer $k$, $g(H,k)$ is the least $N$ such that for **every** $n\ge N$ and every ordered $k$-tuple of nonnegative integers of sum $\binom n2$, there exists an edge-colouring of $K_n$ with exactly these multiplicities and no rainbow copy of $H$. If no $N$ qualifies, the threshold is infinite. Copies are subgraphs. All their specified edges have to be pairwise different in colour. See [Wu and Yan, Definition 1.3 and Question 1.5](https://arxiv.org/pdf/2309.05606v1#page=2) and [Yan's May 2023 seminar, slide 31](https://warwick.ac.uk/fac/sci/maths/people/staff/yan/distribution_of_colours_in_rainbow_h-free_colourings.pdf#page=31).
 
-## The classification so far
+## Classification in this paper
 
 Start with an edge and repeatedly join a new vertex to exactly the two endpoints of an existing edge. For 2-trees on at least five vertices use the following tests in order. A universal vertex is adjacent to every other vertex. Removing one gives a tree $T$. All degrees and paths in the last three rows refer to $T$.
 
