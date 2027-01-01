@@ -42,6 +42,6 @@
 
 在仓库根目录运行 `python verify.py`。需要先安装 [指定 Lean 版本](lean-toolchain)，按 [README](README.md#verification) 获取固定依赖，或者使用 `python verify.py --packages PATH_TO_PACKAGES` 复用完全相同的依赖缓存。使用 `python examples.py` 可运行独立示例，`python examples.py 1 2 3 4 5 6` 指定底树顶点 2 到 7 的父节点，顶点 1 为起点。示例输出用于解释判据，Lean 证明不依赖这些计算。
 
-本工作证明了线性分界和第四种阶的存在，仍未确定所有 2-树的匹配阶，例如全邻点加五点或六点路径。一般退化度二图的增长阶分类仍开放。全文区分已有工作和本次证明，没有经过外部同行评审，不声称世界首创或首次形式化。
+本文证明了线性分界和第四种增长阶的存在。对全邻点加五点或六点路径，本文只给出上下界。上文所引的后续分类给出这两种图的精确阶 $\Theta(k^{4/3})$。一般退化度二图的增长阶分类仍开放。全文区分已有工作和本次证明，没有经过外部同行评审，不声称世界首创或首次形式化。
 
 QingCaiA，2026 年 12 月 13 日。OpenAI Codex 参与研究、证明、测试及写作。代码采用 [MIT](LICENSE)，论文和说明采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。[来源与许可](NOTICE.md)

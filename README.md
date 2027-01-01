@@ -19,7 +19,7 @@ Start with an edge and repeatedly join a new vertex to exactly the two endpoints
 | $T$ has a four-vertex path, and no edge of endpoint degrees at most two lies in every such path | $\Theta_H(k^{5/4})$ | [Matching bounds](Rainbow/Orders.lean#L27) |
 | Remaining cases | $\Omega_H(k^{5/4})$ and $O(k^{4/3})$ | [Reduction](Rainbow/Reduction.lean#L97) |
 
-In the last row, $T$ must be obtainable from a four-vertex path by adding leaves only at its ends. The [shape theorem](Rainbow/Shape.lean#L205) proves this restriction. The exact order remains open here, including for cones over paths on five and six vertices.
+In the last row, $T$ must be obtainable from a four-vertex path by adding leaves only at its ends. The [shape theorem](Rainbow/Shape.lean#L205) proves this restriction. The bounds here leave a gap for cones over paths on five and six vertices. The subsequent classification linked above gives order $\Theta(k^{4/3})$ for both.
 
 ![Examples after deleting the universal vertex. The seven-vertex path and the double star give the new order. The lower right panel illustrates the remaining family.](trees.svg)
 
